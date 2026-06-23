@@ -1,0 +1,1 @@
+liner-grad(135deg,#00feba,#5b548a),inputBg=#ebfffc,https://geocoding-api.open-meteo.com/v1/search?name=Alexandria,https://api.open-meteo.com/v1/forecast?latitude=31.20176&longitude=29.91582&current_weather=true&hourly=relative_humidity_2m,wind_speed_10m
